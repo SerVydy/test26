@@ -1,0 +1,65 @@
+@font-face {
+    font-family: Sen;
+    src: url(../fonts/Sen-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Sen;
+    src: url(../fonts/Sen-ExtraBold.ttf);
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: Sen;
+    src: url(../fonts/Sen-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Sen;
+    src: url(../fonts/Sen-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Sen;
+    src: url(../fonts/Sen-SemiBold.ttf);
+    font-weight: 600;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Sen;
+}
+
+:root{
+    --heading_1: 78px;
+    --heading_2: 55px;
+    --heading_3: 24px;
+    --heading_4: 18px;
+    --heading_5: 16px;
+    --color-base: #000;
+    --color-text: #fff;
+    --color-level-1: #181823;
+    --color-primary: #5221E6;
+    --color-light-grey: #DEECF9;
+    --color-dark-grey: #C7E0F4; 
+    --color-green-accent: #3CC74E;
+    --color-pink-accent: #E95D90;
+    --color-peach-accent: #FFF3E4;
+    --color-peach-accent: #FBE4FF;
+}
+
+h1,h2,h3,h4,h5{
+    font-weight: 600;
+}
+
+h1{
+    font-size: var(--heading_1);
+}
+
+h2{
+    font-size: var(--heading_2);
+}
